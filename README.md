@@ -27,8 +27,6 @@ I work across the whole product: training the model, writing the Python service 
 
 ## The last year
 
-<p align="center"><img src="https://raw.githubusercontent.com/maazxo1/maazxo1/output/activity.svg" width="100%" alt="My GitHub contributions over the last year, by week"></p>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maazxo1/maazxo1/output/github-contribution-grid-snake-dark.svg">
   <img alt="A snake eating my GitHub contributions" src="https://raw.githubusercontent.com/maazxo1/maazxo1/output/github-contribution-grid-snake.svg" width="100%">

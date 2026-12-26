@@ -15,21 +15,6 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-
-      - name: Draw the activity chart
-        run: |
-          pip install --quiet fonttools uharfbuzz
-          mkdir -p dist
-          python scripts/activity.py dist/activity.svg
-        env:
-          PROFILE_USER: ${{ github.repository_owner }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
       - name: Draw the contribution snake
         uses: Platane/snk@v3
         with:
