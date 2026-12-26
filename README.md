@@ -39,12 +39,12 @@ I'm a software engineer at Exaverse and a computer science student at NUML, in I
 
 ### What I reach for
 
-| | |
-|---|---|
-| **Apps** | Flutter, Dart, React |
-| **Servers** | ASP.NET Core, FastAPI, Express, Laravel |
-| **Models** | PyTorch, YOLOv8, OpenCV, local LLMs with Ollama |
-| **Data** | SQL Server, PostgreSQL, MySQL, Firebase |
+<table>
+<tr><td><b>Apps</b></td><td>Flutter, Dart, React</td></tr>
+<tr><td><b>Servers</b></td><td>ASP.NET Core, FastAPI, Express, Laravel</td></tr>
+<tr><td><b>Models</b></td><td>PyTorch, YOLOv8, OpenCV, local LLMs with Ollama</td></tr>
+<tr><td><b>Data</b></td><td>SQL Server, PostgreSQL, MySQL, Firebase</td></tr>
+</table>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maazxo1/maazxo1/output/github-contribution-grid-snake-dark.svg">
