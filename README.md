@@ -28,6 +28,6 @@ I train the model, write the Python service that runs it, and build the app or w
 ## The last year
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maazxo1/maazxo1/output/github-contribution-grid-snake-dark.svg">
-  <img alt="A snake eating my GitHub contributions" src="https://raw.githubusercontent.com/maazxo1/maazxo1/output/github-contribution-grid-snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maazxo1/maazxo1/output/github-contribution-grid-snake-dark.svg?v=2">
+  <img alt="A snake eating my GitHub contributions" src="https://raw.githubusercontent.com/maazxo1/maazxo1/output/github-contribution-grid-snake.svg?v=2" width="100%">
 </picture>
